@@ -1,0 +1,18 @@
+; Engine configuration file for the gateri-godot-stats test and demo project.
+
+config_version=5
+
+[application]
+
+config/name="gateri-godot-stats"
+run/main_scene="res://demo/demo.tscn"
+config/features=PackedStringArray("4.7")
+
+[debug]
+
+gdscript/warnings/untyped_declaration=1
+gdscript/warnings/inferred_declaration=0
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gateri_stats/plugin.cfg")

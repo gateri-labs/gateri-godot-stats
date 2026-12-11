@@ -1,0 +1,5 @@
+# The release zip (git archive) holds only the addon, the licence and the README.
+/* export-ignore
+/addons -export-ignore
+/LICENSE -export-ignore
+/README.md -export-ignore
